@@ -1,0 +1,331 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #000;
+    background-color: #fff;
+    overflow-x: clip;
+}
+
+img {
+    display: block;
+}
+
+button {
+    font-family: inherit;
+    background-color: transparent;
+    padding: 0;
+    border: none;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 26px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+
+.categories {
+    display: flex;
+    align-items: center;
+    gap: 46px;
+}
+
+.categories button {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28px;
+    color: #000;
+}
+
+.categories .active-btn {
+    background-color: #000;
+    color: #fff;
+    padding: 10px 51px;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    transition: 1s;
+}
+
+.additional-buttons {
+    display: flex;
+    align-items: center;
+    gap: 46px;
+}
+
+.first-step {
+    display: flex;
+    align-items: flex-start;
+    padding-bottom: 80px;
+}
+
+.text-area {
+    flex: 0 0 260px;
+    align-self: flex-end;
+    margin-right: 110px;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.text-area .head {
+    font-size: 60px;
+    font-weight: 800;
+    line-height: 60px;
+    letter-spacing: -0.05em;
+}
+
+.text-area .description {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 28px;
+}
+
+.buy {
+    width: fit-content;
+    padding: 11px 31px;
+    border-radius: 20px;
+    background-color: #000;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 28px;
+}
+
+.first {
+    width: 43%;
+    height: auto;
+    margin-top: 66px;
+}
+
+.second {
+    width: 27.5%;
+    height: auto;
+}
+
+.boots-block {
+    display: flex;
+    gap: 12px;
+}
+
+.first-block,
+.second-block {
+    flex: 1;
+    min-width: 0;
+    aspect-ratio: 724 / 454;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+}
+
+.first-block {
+    background-image: url(./img/boot.png);
+    justify-content: space-between;
+}
+
+.second-block {
+    background-image: url(./img/cross.png);
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.block-head {
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 40px;
+    color: #fff;
+    padding: 30px 20px;
+}
+
+.block-description {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #000;
+    padding: 30px 45px 40px;
+    align-self: flex-end;
+}
+
+.block {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #fff;
+    padding: 30px 20px 40px;
+}
+
+.products {
+    margin-top: 40px;
+}
+
+.boots-block + .products {
+    margin-top: 80px;
+}
+
+.products-title {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 40px;
+    margin-bottom: 30px;
+}
+
+.products-track {
+    display: flex;
+    gap: 36px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.products-track::-webkit-scrollbar {
+    display: none;
+}
+
+.product-card {
+    flex: 0 0 300px;
+}
+
+.product-card img {
+    width: 100%;
+    aspect-ratio: 300 / 252;
+    object-fit: cover;
+    margin-bottom: 8px;
+}
+
+.product-name {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+.product-price {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+}
+
+.products-progress {
+    position: relative;
+    height: 2px;
+    margin-top: 24px;
+    background-color: #E5E5E5;
+}
+
+.products-progress span {
+    position: absolute;
+    top: -1px;
+    left: 0;
+    width: 20%;
+    height: 4px;
+    background-color: #000;
+}
+
+.subscribe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 160px 0;
+}
+
+.subscribe-title {
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 40px;
+    margin-bottom: 16px;
+}
+
+.subscribe-text {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    margin-bottom: 24px;
+}
+
+.subscribe-btn {
+    padding: 12px 36px;
+    border: 2px solid #000;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #000;
+    transition: .3s;
+}
+
+.subscribe-btn:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.footer {
+    background-color: #000;
+    color: #fff;
+    padding: 60px 0 30px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-columns {
+    display: flex;
+}
+
+.footer-col {
+    width: 246px;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-col a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 25px;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.footer-head {
+    font-size: 12px;
+    line-height: 20px;
+    color: #808080;
+    margin-bottom: 8px;
+}
+
+.footer-top > .footer-col {
+    width: auto;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 14px;
+}
+
+.footer-socials img {
+    width: 24px;
+    height: 24px;
+}
+
+.footer-copy {
+    margin-top: 90px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 20px;
+    color: #808080;
+}
