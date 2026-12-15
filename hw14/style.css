@@ -131,12 +131,12 @@ header {
 }
 
 .first-block {
-    background-image: url(./img/boot.png);
+    background-image: url('img/boot.png');
     justify-content: space-between;
 }
 
 .second-block {
-    background-image: url(./img/cross.png);
+    background-image: url('img/cross.png');
     flex-direction: column;
     justify-content: space-between;
 }
@@ -328,4 +328,179 @@ header {
     font-size: 12px;
     line-height: 20px;
     color: #808080;
+}
+
+.burger,
+.first-m,
+.second-m {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 24px;
+    }
+
+    header {
+        padding: 24px 0;
+    }
+
+    .burger {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 24px;
+        height: 18px;
+    }
+
+    .burger span {
+        display: block;
+        height: 2px;
+        background-color: #000;
+    }
+
+    .categories button:not(.active-btn) {
+        display: none;
+    }
+
+    .categories .active-btn {
+        padding: 10px 52px;
+    }
+
+    .additional-buttons {
+        gap: 16px;
+    }
+
+    .first-step {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        margin: 0 -24px;
+        padding-bottom: 40px;
+    }
+
+    .first,
+    .second {
+        display: none;
+    }
+
+    .first-m {
+        display: block;
+        grid-column: 1;
+        grid-row: 1;
+        width: 105%;
+        height: auto;
+    }
+
+    .second-m {
+        display: block;
+        grid-column: 2;
+        grid-row: 1;
+        width: 105%;
+        height: auto;
+        margin: 75px 0 0 -8px;
+    }
+
+    .text-area {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        margin: 32px 0 0;
+        padding: 0 24px;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .boots-block {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .first-block,
+    .second-block {
+        flex: none;
+        aspect-ratio: 1 / 1;
+    }
+
+    .first-block {
+        flex-direction: column;
+    }
+
+    .block-head {
+        font-size: 32px;
+        line-height: 32px;
+        padding: 20px;
+    }
+
+    .block-description,
+    .block {
+        font-size: 14px;
+        line-height: 20px;
+        padding: 0 20px 20px;
+        white-space: nowrap;
+    }
+
+    .boots-block + .products {
+        margin-top: 48px;
+    }
+
+    .products {
+        margin-top: 32px;
+    }
+
+    .products-title {
+        font-size: 28px;
+        line-height: 36px;
+        margin-bottom: 16px;
+    }
+
+    .products-track {
+        gap: 16px;
+    }
+
+    .product-card {
+        flex: 0 0 252px;
+    }
+
+    .product-card img {
+        aspect-ratio: 1 / 1;
+    }
+
+    .products-progress {
+        margin-top: 16px;
+    }
+
+    .subscribe {
+        padding: 80px 0;
+    }
+
+    .footer {
+        padding: 50px 0 30px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        gap: 36px;
+    }
+
+    .footer-columns {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        row-gap: 36px;
+        width: 100%;
+    }
+
+    .footer-col {
+        width: auto;
+    }
+
+    .footer-copy {
+        margin-top: 50px;
+    }
+    .first-block {
+        background-image: url('img/mobile-women.png');
+    }
+
+    .second-block {
+        background-image: url('img/mobile-cross.png');
+    }
 }
